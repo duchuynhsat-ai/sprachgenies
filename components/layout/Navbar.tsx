@@ -4,7 +4,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-8 py-5">
 
         {/* Logo */}
-        <a href="#" className="flex items-center gap-3">
+        <a href="/" className="flex items-center gap-3">
           <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-orange-600 font-bold text-white">
             SG
           </div>
@@ -27,7 +27,7 @@ export default function Navbar() {
 
           <a href="#method">Phương pháp</a>
 
-          <a href="#chunking">Chunking</a>
+          <a href="/library">Chunking</a>
 
           <a href="#blog">Blog</a>
 
