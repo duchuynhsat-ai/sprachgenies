@@ -1,52 +1,28 @@
+import Logo from "./Logo";
+import Navigation from "./Navigation";
+import Button from "../shared/Button";
+
 export default function Navbar() {
   return (
-    <header className="fixed top-0 left-0 z-50 w-full border-b bg-white/90 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-8 py-5">
+    <header className="fixed top-0 left-0 z-50 w-full border-b bg-white/95 backdrop-blur">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-8 py-3">
 
-        {/* Logo */}
-        <a href="/" className="flex items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-orange-600 font-bold text-white">
-            SG
-          </div>
+        <Logo />
 
-          <div>
-            <h1 className="text-xl font-bold text-orange-600">
-              SprachGenies
-            </h1>
+        <Navigation />
 
-            <p className="text-xs text-gray-500">
-              Learn Smarter
-            </p>
-          </div>
-        </a>
-
-        {/* Menu */}
-        <nav className="hidden gap-8 lg:flex">
-
-          <a href="#about">Giới thiệu</a>
-
-          <a href="#method">Phương pháp</a>
-
-          <a href="/library">Chunking</a>
-
-          <a href="#blog">Blog</a>
-
-          <a href="#journey">Hành trình</a>
-
-          <a href="#contact">Liên hệ</a>
-
-        </nav>
-
-        {/* Right */}
         <div className="flex items-center gap-4">
 
-          <button className="rounded-lg border px-4 py-2">
-            VI | DE
+          <button className="rounded-xl border border-gray-300 px-4 py-2 hover:bg-gray-100 transition">
+            🌍 VI | DE
           </button>
 
-          <button className="rounded-xl bg-orange-600 px-5 py-3 font-semibold text-white hover:bg-orange-700">
-            📥 Nhận PDF
-          </button>
+          <Button
+            href="/courses"
+            variant="primary"
+          >
+            🚀 Bắt đầu học
+          </Button>
 
         </div>
 

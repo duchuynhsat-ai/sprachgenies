@@ -1,10 +1,9 @@
 import Navbar from "@/components/layout/Navbar";
+import Hero from "@/components/home/Hero";
+import Method from "@/components/home/Method";
+import Footer from "@/components/layout/Footer";
 
-import Hero from "@/components/sections/Hero";
-import Method from "@/components/sections/Method";
-import Chunking from "@/components/sections/Chunking";
-
-export default function Home() {
+export default function HomePage() {
   return (
     <>
       <Navbar />
@@ -13,7 +12,7 @@ export default function Home() {
 
       <Method />
 
-      <Chunking />
+      <Footer />
     </>
   );
 }
