@@ -6,7 +6,7 @@ export const library = [
     pages: 120,
     chunks: 320,
     description: "Các cụm từ giao tiếp hằng ngày theo phương pháp Chunking.",
-    pdf: "/pdf/chunking-alltag.pdf",
+
     cover: "/covers/chunking-alltag.png",
     free: true,
   },
@@ -42,7 +42,7 @@ export const library = [
     pages: 250,
     chunks: 700,
     description: "Chunking dành cho Schreiben, Sprechen và Redemittel B2.",
-    pdf: "/pdf/chunking-b2.pdf",
+
     cover: "/covers/chunking-b2.png",
     free: true,
   },
