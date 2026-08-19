@@ -15,7 +15,7 @@ export default function Navbar() {
         <Logo />
 
         {/* ================= DESKTOP ================= */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden xl:flex items-center gap-8">
 
           <Navigation />
 
@@ -39,8 +39,8 @@ export default function Navbar() {
 
         </div>
 
-        {/* ================= MOBILE ================= */}
-        <div className="flex items-center gap-3 md:hidden">
+        {/* ================= MOBILE / TABLET ================= */}
+        <div className="flex items-center gap-3 xl:hidden">
 
           {/* LANGUAGE */}
           <button
